@@ -286,3 +286,5 @@ http://flussonic.izone.az:80/xezertv/index.m3u8
 https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Xezer" group-title="AZ - AZERBAYCAN",Xəzər
+http://flussonic.izone.az:80/xezertv/index.m3u8
