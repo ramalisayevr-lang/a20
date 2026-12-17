@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="106.3 FM" group-title="AZERBAYCAN",106.3 FM
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470895
-#EXTINF:-1 tvg-name="7/24 BOZBASH PICTURES TV" group-title="AZERBAYCAN",7/24 BOZBASH PICTURES TV
 http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472308
 #EXTINF:-1 tvg-name="AGRO TV AZERBAYCAN" group-title="AZERBAYCAN",AGRO TV AZERBAYCAN
 http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415119
@@ -288,5 +285,3 @@ https://xezer.tvstream.az/hls/stream/index.m3u8
 http://flussonic.izone.az:80/xezertv/index.m3u8
 #EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Qafqaz TV" group-title="Azərbaycan",Qafqaz TV
-https://streams.livetv.az/azerbaijan/qafqaztv/playlist.m3u8
