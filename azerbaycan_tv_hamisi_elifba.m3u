@@ -284,7 +284,7 @@ http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 http://flussonic.izone.az:80/xezertv/index.m3u8
 #EXTVLCOPT:http-referrer=https://xezerxeber.az/
 https://xezer.tvstream.az/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
-https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Xezer" group-title="AZ - AZERBAYCAN",Xəzər
 http://flussonic.izone.az:80/xezertv/index.m3u8
+#EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
+https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
