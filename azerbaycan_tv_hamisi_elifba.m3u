@@ -280,8 +280,6 @@ http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415112
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1 tvg-id="VostokTV.az@SD",Vostok TV [Geo-blocked]
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
-#EXTINF:-1 tvg-name="Xazar TV" group-title="AZERBAYCAN",Xazar TV
-http://f8cwq5dt.akticatv.ru/iptv/CNGYQL777HWV55/2199/index.m3u8
 #EXTINF:-1 tvg-name="Xezer" group-title="AZERBAYCAN",Xezer
 http://flussonic.izone.az:80/xezertv/index.m3u8
 #EXTVLCOPT:http-referrer=https://xezerxeber.az/
