@@ -294,7 +294,5 @@ https://www.xezerxeber.az/stream/index.m3u8
 #EXTINF:-1 tvg-id="xezer" tvg-name="Xəzər TV" tvg-logo="https://yoda.az/logos/xazar.png" group-title="General",Xəzər TV
 #EXTVLCOPT:http-referrer=https://xezerxeber.az/
 https://xezer.tvstream.az/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="yurdfmtv" tvg-name="Yurd FM TV" group-title="Music",Yurd FM TV
-https://restreamer.livetv.az/yurdfm.index.m3u8
 #EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
