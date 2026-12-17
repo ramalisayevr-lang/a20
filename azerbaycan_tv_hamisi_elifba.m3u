@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="106.3 FM" group-title="AZERBAYCAN",106.3 FM
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470895
+#EXTINF:-1 tvg-name="7/24 BOZBASH PICTURES TV" group-title="AZERBAYCAN",7/24 BOZBASH PICTURES TV
 http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472308
 #EXTINF:-1 tvg-name="AGRO TV AZERBAYCAN" group-title="AZERBAYCAN",AGRO TV AZERBAYCAN
 http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415119
@@ -14,7 +17,7 @@ https://53be5ef2d13aa.streamlock.net/cubesanewz-secure/smil:cubesanewz-secure-we
 #EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/
 https://edge-de-04.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AnewZTV.az",AnewZ TV
-http://svln.li/anewz.m3u8
+http://svln.li/anewz.m3u
 #EXTINF:-1 tvg-id="AnewZTV.az",AnewZ TV
 #EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/em/cubesanewz-secure/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
@@ -277,11 +280,25 @@ http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415112
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1 tvg-id="VostokTV.az@SD",Vostok TV [Geo-blocked]
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 tvg-name="Xazar TV" group-title="AZERBAYCAN",Xazar TV
+http://f8cwq5dt.akticatv.ru/iptv/CNGYQL777HWV55/2199/index.m3u8
 #EXTINF:-1 tvg-name="Xezer" group-title="AZERBAYCAN",Xezer
 http://flussonic.izone.az:80/xezertv/index.m3u8
+#EXTINF:-1 tvg-name="Xezer" group-title="AZERBAYCAN",Xezer
+#EXTINF:-1 tvg-name="XEZER TV" group-title="AZERBAYCAN",XEZER TV
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470841
+#EXTINF:-1 tvg-id="XezerTV.az",Xezer TV
+https://xezer.tvstream.az/hls/stream/main_stream.m3u8
+#EXTINF:-1 tvg-id="XezerTV.az@SD",Xezer TV (720p)
+https://www.xezerxeber.az/stream/index.m3u8
+#EXTINF:-1 tvg-name="XEZER TV HD" group-title="AZERBAYCAN",XEZER TV HD
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470840
+#EXTINF:-1 tvg-name="XEZER TV HD*" group-title="AZERBAYCAN",XEZER TV HD*
+http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470849
+#EXTINF:-1 tvg-id="xezer" tvg-name="Xəzər TV" tvg-logo="https://yoda.az/logos/xazar.png" group-title="General",Xəzər TV
 #EXTVLCOPT:http-referrer=https://xezerxeber.az/
 https://xezer.tvstream.az/hls/stream/index.m3u8
-#EXTINF:-1 tvg-name="Xezer" group-title="AZ - AZERBAYCAN",Xəzər
-http://flussonic.izone.az:80/xezertv/index.m3u8
+#EXTINF:-1 tvg-id="yurdfmtv" tvg-name="Yurd FM TV" group-title="Music",Yurd FM TV
+https://restreamer.livetv.az/yurdfm.index.m3u8
 #EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
