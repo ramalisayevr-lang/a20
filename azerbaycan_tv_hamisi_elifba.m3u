@@ -54,20 +54,12 @@ https://stream.ftv.az/live/ftv.m3u8
 https://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="haditv" tvg-name="Hadi TV" tvg-logo="https://az.haditv.co.uk/pics/logo.png" group-title="Religious",Hadi TV
 https://bucharest.zeuscdn724.com/lb0/H3/index.m3u8
-#EXTINF:-1 tvg-name="HTV GENCE" group-title="AZERBAYCAN",HTV GENCE
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470891
 #EXTINF:-1 tvg-name="Ictimai TV" group-title="AZERBAYCAN",Ictimai TV
 http://flussonic.izone.az:80/ictimaitv/index.m3u8
 #EXTINF:-1 tvg-id="ictimaitv" tvg-name="İctimai TV" tvg-logo="https://yoda.az/logos/itv.png" group-title="General",İctimai TV
 https://live.itv.az/itv.m3u8
 #EXTINF:-1 tvg-name="Idman Azerbaycan" group-title="AZERBAYCAN",Idman Azerbaycan
 http://flussonic.izone.az:80/idmanaz/index.m3u8
-#EXTINF:-1 tvg-id="Kanal35.az@SD",Kanal 35 (720p)
-https://str2.yodacdn.net/kanal35/index.m3u8
-#EXTINF:-1 tvg-name="KANAL 35 NAXCIVAN" group-title="AZERBAYCAN",KANAL 35 NAXCIVAN
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415119
-#EXTINF:-1 tvg-name="KANAL 52 AZ" group-title="AZERBAYCAN",KANAL 52 AZ
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470890
 #EXTINF:-1 tvg-id="Kanal65Music.az@SD",Kanal 65 Music
 https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
 #EXTINF:-1 tvg-name="KANAL ON4" group-title="AZERBAYCAN",KANAL ON4
