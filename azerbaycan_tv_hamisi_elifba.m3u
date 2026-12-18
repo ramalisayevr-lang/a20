@@ -50,10 +50,6 @@ http://85.132.53.162:1935/live/eltv/playlist.m3u8
 http://flussonic.izone.az:80/cbc/index.m3u8
 #EXTINF:-1 tvg-id="FTV.az@SD",FTV
 https://stream.ftv.az/live/ftv.m3u8
-#EXTINF:-1 tvg-name="F TV HD" group-title="AZERBAYCAN",F TV HD
-https://vsrvi.az-streamingserver.com:3833/live/ofhwiwudLive.m3u8
-#EXTINF:-1 tvg-name="GEMAZ TV" group-title="AZERBAYCAN",GEMAZ TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415113
 #EXTINF:-1 tvg-id="GunAZTV.az@SD",GunAZ TV
 https://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="haditv" tvg-name="Hadi TV" tvg-logo="https://az.haditv.co.uk/pics/logo.png" group-title="Religious",Hadi TV
