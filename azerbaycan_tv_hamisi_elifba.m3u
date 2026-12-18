@@ -62,14 +62,8 @@ https://live.itv.az/itv.m3u8
 http://flussonic.izone.az:80/idmanaz/index.m3u8
 #EXTINF:-1 tvg-id="Kanal65Music.az@SD",Kanal 65 Music
 https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
-#EXTINF:-1 tvg-name="KANAL ON4" group-title="AZERBAYCAN",KANAL ON4
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415124
 #EXTINF:-1 tvg-id="start" tvg-name="Kanal S" tvg-logo="https://yoda.az/logos/start.png" group-title="General",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:-1 tvg-name="Kepez TV" group-title="AZERBAYCAN",Kepez TV
-http://85.132.61.184:8080/arbkepez/live/index.m3u8
-#EXTINF:-1 tvg-name="KEPEZ TV (GENCE)" group-title="AZERBAYCAN",KEPEZ TV (GENCE)
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415144
 #EXTINF:-1 tvg-id="knmusictv" tvg-name="KN Music TV" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Music",KN Music TV
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KNMusicTV.az",KN Music TV
