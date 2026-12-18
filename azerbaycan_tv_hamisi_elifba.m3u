@@ -32,14 +32,10 @@ https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
 https://biznestv.az/hls/live.m3u8
 #EXTINF:-1 tvg-id="CBC.az@HD",CBC [Geo-blocked]
 http://185.118.50.218/cbc/video.m3u8
-#EXTINF:-1 tvg-name="CBC HD" group-title="AZERBAYCAN",CBC HD
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/95371
 #EXTINF:-1 tvg-id="cbcsport" tvg-name="CBC Sport" tvg-logo="https://i.imgur.com/3mEdjuq.png" group-title="Sports",CBC Sport
 https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 #EXTINF:-1 tvg-name="CBC Sport HD" group-title="AZERBAYCAN",CBC Sport HD
 http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
-#EXTINF:-1 tvg-id="CBCSport.az@HD",CBC Sport HD [Geo-blocked]
-https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",CBC TV Azərbaycan
 http://flussonic.izone.az:80/cbc/index.m3u8
 #EXTINF:-1 tvg-name="CTV AZ" group-title="AZERBAYCAN",CTV AZ
