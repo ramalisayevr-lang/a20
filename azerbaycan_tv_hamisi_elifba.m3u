@@ -64,24 +64,8 @@ http://flussonic.izone.az:80/idmanaz/index.m3u8
 https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
 #EXTINF:-1 tvg-id="start" tvg-name="Kanal S" tvg-logo="https://yoda.az/logos/start.png" group-title="General",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:-1 tvg-id="knmusictv" tvg-name="KN Music TV" tvg-logo="https://www.knmusictv.com/wp-content/uploads/2026/01/LOGO2112.png" group-title="Music",KN Music TV
-https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="KNMusicTV.az",KN Music TV
-https://cdn4.yayin.com.tr/kntv/video.m3u8
-#EXTINF:-1 tvg-name="KONUL TV" group-title="AZERBAYCAN",KONUL TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415117
-#EXTINF:-1 tvg-name="KONUL TV" group-title="AZERBAYCAN",KONUL TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470804
-#EXTINF:-1 tvg-id="KonulTV.az@SD",Konul TV
-http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kapaztv" tvg-name="Kəpəz TV" tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/3/3e/K%C9%99p%C9%99z_TV_%282019-h.h.%29.png/500px-K%C9%99p%C9%99z_TV_%282019-h.h.%29.png" group-title="Regional",Kəpəz TV
 http://85.132.78.122:8050/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="ktvmusic" tvg-name="KTV Music" group-title="Music",KTV Music
-https://cdn4.yayin.com.tr/bakixebertv/video.m3u8
-#EXTINF:-1 tvg-name="LIVE TV" group-title="AZERBAYCAN",LIVE TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415118
-#EXTINF:-1 tvg-name="LIVE TV AZ" group-title="AZERBAYCAN",LIVE TV AZ
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470888
 #EXTINF:-1 tvg-name="Medeniyyet TV" group-title="AZERBAYCAN",Medeniyyet TV
 http://flussonic.izone.az:80/medeniyyet/index.m3u8
 #EXTINF:-1 tvg-id="MedeniyyetTV.az@SD",Medeniyyet TV (1080p)
