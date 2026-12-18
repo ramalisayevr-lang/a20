@@ -112,12 +112,8 @@ http://flussonic.izone.az:80/tmb/index.m3u8
 http://flussonic.izone.az:80/tmb/index.m3u8
 #EXTINF:-1 tvg-name="TRT 1" group-title="AZERBAYCAN",TRT 1
 http://flussonic.izone.az:80/trt1/index.m3u8
-#EXTINF:-1 tvg-id="TV1.az@SD",TV 1
-https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:-1 tvg-id="UlduzMusicAZ.az@SD",Ulduz Music AZ
 https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
-#EXTINF:-1 tvg-name="VASTOK TV" group-title="AZERBAYCAN",VASTOK TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415112
 #EXTINF:-1 tvg-id="vilayettv" tvg-name="Vilayət TV" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png" group-title="South Azerbaijan",Vilayət TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
 #EXTINF:-1 tvg-id="VostokTV.az@SD",Vostok TV [Geo-blocked]
