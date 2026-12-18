@@ -38,16 +38,6 @@ https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",CBC TV Azərbaycan
 http://flussonic.izone.az:80/cbc/index.m3u8
-#EXTINF:-1 tvg-name="CTV AZ" group-title="AZERBAYCAN",CTV AZ
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/475374
-#EXTINF:-1 tvg-name="CTV MUSIC" group-title="AZERBAYCAN",CTV MUSIC
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470901
-#EXTINF:-1 tvg-name="CTV SINEMA" group-title="AZERBAYCAN",CTV SINEMA
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472310
-#EXTINF:-1 tvg-name="CTV YERLI" group-title="AZERBAYCAN",CTV YERLI
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472309
-#EXTINF:-1 tvg-id="DigiNetCinema.az@SD",DigiNet Cinema [Geo-blocked]
-https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
 #EXTINF:-1 tvg-name="Dunya TV" group-title="AZERBAYCAN",Dunya TV
 http://flussonic.izone.az:80/dunyatv/index.m3u8
 #EXTINF:-1 tvg-id="dunyatv" tvg-name="Dünya TV" tvg-logo="https://dunyatv.az/logo.png" group-title="Regional",Dünya TV
