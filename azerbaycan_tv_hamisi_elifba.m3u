@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="AL ZAHRA TV" group-title="AZERBAYCAN",AL ZAHRA TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470887
-#EXTINF:-1 tvg-id="AnewZTV.az@SD",AnewZ
-https://53be5ef2d13aa.streamlock.net/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="anewz" tvg-name="AnewZ TV" tvg-logo="https://i.imgur.com/Lwgdbuu.png" group-title="News",AnewZ TV
 #EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/
 https://edge-de-04.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
