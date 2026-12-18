@@ -68,26 +68,14 @@ https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 http://85.132.78.122:8050/hls/stream/index.m3u8
 #EXTINF:-1 tvg-name="Medeniyyet TV" group-title="AZERBAYCAN",Medeniyyet TV
 http://flussonic.izone.az:80/medeniyyet/index.m3u8
-#EXTINF:-1 tvg-id="MedeniyyetTV.az@SD",Medeniyyet TV (1080p)
-https://str.yodacdn.net/medeniyyettele/index.m3u8
 #EXTINF:-1 tvg-id="MedeniyyetTV.az",Medeniyyet TV [Geo-blocked]
 http://185.32.44.154/medeniyyet/index.m3u8
-#EXTINF:-1 tvg-id="mediafmtv" tvg-name="Media FM TV" group-title="Music",Media FM TV
-https://restreamer.livetv.az/mediafm.index.m3u8
 #EXTINF:-1 tvg-id="MusicAzerbaijan.az@SD",Music Azerbaijan
 https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 #EXTINF:-1 tvg-name="MuzTv Azerbaycan" group-title="AZERBAYCAN",MuzTv Azerbaycan
 http://flussonic.izone.az:80/muztvaz/index.m3u8
-#EXTINF:-1 tvg-name="NAXCIVAN TV" group-title="AZERBAYCAN",NAXCIVAN TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415109
-#EXTINF:-1 tvg-id="NaxcivanTV.az@SD",Naxcivan TV (720p)
-https://str2.yodacdn.net/ntv/video.m3u8
 #EXTINF:-1 tvg-id="NowMusicAZ.az@SD",Now Music AZ
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
-#EXTINF:-1 tvg-name="POPAZERI MUZIK" group-title="AZERBAYCAN",POPAZERI MUZIK
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470885
-#EXTINF:-1 tvg-name="QAFQAZ TV" group-title="AZERBAYCAN",QAFQAZ TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470898
 #EXTINF:-1 tvg-name="QEBELE TV" group-title="AZERBAYCAN",QEBELE TV
 http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470886
 #EXTINF:-1 tvg-id="qerbiazerbaycan" tvg-name="Qərbi Azərbaycan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="South Azerbaijan",Qərbi Azərbaycan TV
