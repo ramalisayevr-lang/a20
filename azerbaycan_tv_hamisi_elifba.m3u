@@ -20,22 +20,6 @@ https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 http://erlyvideo.izone.az:80/atvhd/index.m3u8
 #EXTINF:-1 tvg-id="ayaztv" tvg-name="Ayaz TV" tvg-logo="https://www.ayaztv.com/storage/assets/site_logo.png" group-title="General",Ayaz TV
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
-#EXTINF:-1 tvg-name="Azad Azerbaycan" group-title="AZERBAYCAN",Azad Azerbaycan
-http://flussonic.izone.az:80/azadazerbaycan/index.m3u8
-#EXTINF:-1 tvg-name="AZAD AZERBAYCAN" group-title="AZERBAYCAN",AZAD AZERBAYCAN
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470852
-#EXTINF:-1 tvg-name="AZAD AZERBAYCAN HD" group-title="AZERBAYCAN",AZAD AZERBAYCAN HD
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470851
-#EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",Azad Azərbaycan
-http://flussonic.izone.az:80/azadazerbaycan/index.m3u8
-#EXTINF:-1 tvg-name="AZAD SOZ TV" group-title="AZERBAYCAN",AZAD SOZ TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470886
-#EXTINF:-1 tvg-name="AZNEWS TV" group-title="AZERBAYCAN",AZNEWS TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415103
-#EXTINF:-1 tvg-name="Az News TV" group-title="AZERBAYCAN",Az News TV
-https://edge1.socialsmart.tv/aznews/smil/aznews/720p/chunks.m3u8
-#EXTINF:-1 tvg-name="AZ STAR TV" group-title="AZERBAYCAN",AZ STAR TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470889
 #EXTINF:-1 tvg-id="azstartv" tvg-name="AzStar TV" group-title="General",AzStar TV
 https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
 #EXTINF:-1 tvg-name="AZTV" group-title="AZERBAYCAN",AZTV
