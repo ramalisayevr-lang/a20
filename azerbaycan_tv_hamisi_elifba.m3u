@@ -10,13 +10,9 @@ http://flussonic.izone.az:80/arb24/index.m3u8
 http://185.32.44.154/arb24/index.m3u8
 #EXTINF:-1 tvg-name="ARB Gunesh" group-title="AZERBAYCAN",ARB Gunesh
 http://flussonic.izone.az:80/arbgunesh/index.m3u8
-#EXTINF:-1 tvg-id="ARBGunesh.az@HD",ARB Gunesh [Geo-blocked]
-http://185.118.50.218/arbgunesh/video.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",ARB Günəş
 http://flussonic.izone.az:80/arbgunesh/index.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",ARB TV
-http://flussonic.izone.az:80/arb/index.m3u8
-#EXTINF:-1 tvg-name="ARB TV (Region TV)" group-title="AZERBAYCAN",ARB TV (Region TV)
 http://flussonic.izone.az:80/arb/index.m3u8
 #EXTINF:-1 tvg-id="atv" tvg-name="ATV" tvg-logo="https://yoda.az/logos/atv.svg" group-title="General",ATV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
