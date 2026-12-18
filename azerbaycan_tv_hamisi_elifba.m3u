@@ -42,16 +42,12 @@ http://flussonic.izone.az:80/cbc/index.m3u8
 http://flussonic.izone.az:80/dunyatv/index.m3u8
 #EXTINF:-1 tvg-id="dunyatv" tvg-name="Dünya TV" tvg-logo="https://dunyatv.az/logo.png" group-title="Regional",Dünya TV
 https://stream.dunyatv.az/live/dunyatv.m3u8
-#EXTINF:-1 tvg-id="DunyaTV.az",Dunya TV [Geo-blocked]
-http://185.118.50.218/dunyatv/video.m3u8
 #EXTINF:-1 tvg-id="eltv" tvg-name="EL TV" tvg-logo="https://i.imgur.com/tTlokZ2.png" group-title="General",EL TV
 https://live.eltv.az/live/eltv/playlist.m3u8
 #EXTINF:-1 tvg-id="ELTV.az@SD",EL TV (260p) [Not 24/7]
 http://85.132.53.162:1935/live/eltv/playlist.m3u8
 #EXTINF:-1 tvg-name="Fox / CBC TV AZERBAYCAN" group-title="AZERBAYCAN",Fox / CBC TV AZERBAYCAN
 http://flussonic.izone.az:80/cbc/index.m3u8
-#EXTINF:-1 tvg-name="FTV" group-title="AZERBAYCAN",FTV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470893
 #EXTINF:-1 tvg-id="FTV.az@SD",FTV
 https://stream.ftv.az/live/ftv.m3u8
 #EXTINF:-1 tvg-name="F TV HD" group-title="AZERBAYCAN",F TV HD
