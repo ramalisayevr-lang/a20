@@ -4,10 +4,6 @@
 https://edge-de-04.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="apatv" tvg-name="APA TV" tvg-logo="https://yoda.az/logos/apatv.png" group-title="News",APA TV
 http://stream.apa.tv/apastream/index.m3u8
-#EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24
-#EXTVLCOPT:http-referrer=https://tvstream.az/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://az.tvstream.az/hls/stream5/stream.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",ARB 24
 http://flussonic.izone.az:80/arb24/index.m3u8
 #EXTINF:-1 tvg-id="ARB24.az@HD",ARB 24 HD [Geo-blocked]
