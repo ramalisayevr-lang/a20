@@ -76,8 +76,6 @@ https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 http://flussonic.izone.az:80/muztvaz/index.m3u8
 #EXTINF:-1 tvg-id="NowMusicAZ.az@SD",Now Music AZ
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
-#EXTINF:-1 tvg-name="QEBELE TV" group-title="AZERBAYCAN",QEBELE TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470886
 #EXTINF:-1 tvg-id="qerbiazerbaycan" tvg-name="Qərbi Azərbaycan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="South Azerbaijan",Qərbi Azərbaycan TV
 https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTMBTV.az@HD",Radio TMB TV [Geo-blocked]
@@ -90,14 +88,10 @@ http://flussonic.izone.az:80/realtv/index.m3u8
 http://185.118.50.218/realtv/video.m3u8
 #EXTINF:-1 tvg-id="savalan" tvg-name="Savalan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/f/f2/Ardabil_SABALAN.png" group-title="South Azerbaijan",Savalan TV
 https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SesTV.az",Ses TV [Geo-blocked]
-http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
 #EXTINF:-1 tvg-id="ShirvanTV.az@SD",Shirvan TV
 https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="sahand" tvg-name="Səhənd TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/3/37/Tabriz_Sahand.svg/960px-Tabriz_Sahand.svg.png" group-title="South Azerbaijan",Səhənd TV
 https://ncdn.telewebion.ir/sahand/live/playlist.m3u8
-#EXTINF:-1 tvg-name="SHOWPLUS TV" group-title="AZERBAYCAN",SHOWPLUS TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470892
 #EXTINF:-1 tvg-id="showplus" tvg-name="Show Plus TV" tvg-logo="https://yoda.az/logos/showplus.png" group-title="General",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 tvg-name="Show TV" group-title="AZERBAYCAN",Show TV
