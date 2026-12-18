@@ -94,10 +94,6 @@ https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8
 https://ncdn.telewebion.ir/sahand/live/playlist.m3u8
 #EXTINF:-1 tvg-id="showplus" tvg-name="Show Plus TV" tvg-logo="https://yoda.az/logos/showplus.png" group-title="General",Show Plus TV
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:-1 tvg-name="Show TV" group-title="AZERBAYCAN",Show TV
-http://flussonic.izone.az:80/showtv/index.m3u8
-#EXTINF:-1 tvg-name="SON UMID TV" group-title="AZERBAYCAN",SON UMID TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470828
 #EXTINF:-1 tvg-id="SonUmidTV.az@SD",Son Umid TV
 https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
 #EXTINF:-1 tvg-name="Space TV" group-title="AZERBAYCAN",Space TV
@@ -110,18 +106,12 @@ https://az.tvstream.az/hls/stream8/stream.m3u8
 http://flussonic.izone.az:80/spacetv/index.m3u8
 #EXTINF:-1 tvg-id="sestv" tvg-name="Səs TV" tvg-logo="https://sestv.az/assets/images/apple-touch-icon.png" group-title="News",Səs TV
 http://145.239.37.125:20458/maksimtv/maksimtv/playlist.m3u8
-#EXTINF:-1 tvg-name="TMB AZ" group-title="AZERBAYCAN",TMB AZ
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470884
 #EXTINF:-1 tvg-name="TMB TV" group-title="AZERBAYCAN",TMB TV
 http://flussonic.izone.az:80/tmb/index.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",TMB TV
 http://flussonic.izone.az:80/tmb/index.m3u8
 #EXTINF:-1 tvg-name="TRT 1" group-title="AZERBAYCAN",TRT 1
 http://flussonic.izone.az:80/trt1/index.m3u8
-#EXTINF:-1 tvg-name="TRT AVAZ" group-title="AZERBAYCAN",TRT AVAZ
-http://flussonic.izone.az:80/trtavaz/index.m3u8
-#EXTINF:-1 tvg-name="TRT Belgesel" group-title="AZERBAYCAN",TRT Belgesel
-http://flussonic.izone.az:80/trtbelgesel/index.m3u8
 #EXTINF:-1 tvg-id="TV1.az@SD",TV 1
 https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8
 #EXTINF:-1 tvg-id="UlduzMusicAZ.az@SD",Ulduz Music AZ
