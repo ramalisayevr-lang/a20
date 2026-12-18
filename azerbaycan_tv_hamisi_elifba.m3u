@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="106.3 FM" group-title="AZERBAYCAN",106.3 FM
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470895
-#EXTINF:-1 tvg-name="7/24 BOZBASH PICTURES TV" group-title="AZERBAYCAN",7/24 BOZBASH PICTURES TV
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/472308
-#EXTINF:-1 tvg-name="AGRO TV AZERBAYCAN" group-title="AZERBAYCAN",AGRO TV AZERBAYCAN
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415119
-#EXTINF:-1 tvg-id="AlvinChannelTV.az@SD",Alvin Channel TV (360p) [Not 24/7]
-https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8
-#EXTINF:-1 tvg-name="ALVIN CHANNEL TV (MINGECEVIR)" group-title="AZERBAYCAN",ALVIN CHANNEL TV (MINGECEVIR)
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470899
 #EXTINF:-1 tvg-name="AL ZAHRA TV" group-title="AZERBAYCAN",AL ZAHRA TV
 http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470887
 #EXTINF:-1 tvg-id="AnewZTV.az@SD",AnewZ
