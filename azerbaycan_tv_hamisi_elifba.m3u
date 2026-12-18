@@ -2,16 +2,6 @@
 #EXTINF:-1 tvg-id="anewz" tvg-name="AnewZ TV" tvg-logo="https://i.imgur.com/Lwgdbuu.png" group-title="News",AnewZ TV
 #EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/
 https://edge-de-04.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="AnewZTV.az",AnewZ TV
-http://svln.li/anewz.m3u
-#EXTINF:-1 tvg-id="AnewZTV.az",AnewZ TV
-#EXTVLCOPT:http-referrer=https://cdn.maksnet.tv/em/cubesanewz-secure/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="AN.T" group-title="AZERBAYCAN",AN.T
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/415108
-#EXTINF:-1 tvg-name="APA Televizor" group-title="AZERBAYCAN",APA Televizor
-http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470896
 #EXTINF:-1 tvg-id="apatv" tvg-name="APA TV" tvg-logo="https://yoda.az/logos/apatv.png" group-title="News",APA TV
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1 tvg-name="ARB 24" group-title="AZERBAYCAN",ARB 24
