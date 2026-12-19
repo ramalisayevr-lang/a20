@@ -101,7 +101,7 @@ https://az.tvstream.az/hls/stream8/stream.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",Space TV
 http://flussonic.izone.az:80/spacetv/index.m3u8
 #EXTINF:-1,Space TV
-https://az.tvstream.az/hls/stream8/stream.m3u8
+https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-name="TMB TV" group-title="AZERBAYCAN",TMB TV
 http://flussonic.izone.az:80/tmb/index.m3u8
 #EXTINF:-1 group-title="AZ ∞ AZERBAYCAN",TMB TV
