@@ -28,8 +28,6 @@ https://operativmm.az/tvs/az/stream9/index.m3u8
 https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTINF:-1 tvg-id="BalacanTV.az@SD",Balacan TV
 https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
-#EXTINF:-1 tvg-id="biznestv" tvg-name="Biznes TV" group-title="Business",Biznes TV
-https://biznestv.az/hls/live.m3u8
 #EXTINF:-1 tvg-id="CBC.az@HD",CBC [Geo-blocked]
 http://185.118.50.218/cbc/video.m3u8
 #EXTINF:-1 tvg-id="cbcsport" tvg-name="CBC Sport" tvg-logo="https://i.imgur.com/3mEdjuq.png" group-title="Sports",CBC Sport
@@ -46,8 +44,6 @@ https://stream.dunyatv.az/live/dunyatv.m3u8
 https://live.eltv.az/live/eltv/playlist.m3u8
 #EXTINF:-1 tvg-id="ELTV.az@SD",EL TV (260p) [Not 24/7]
 http://85.132.53.162:1935/live/eltv/playlist.m3u8
-#EXTINF:-1 tvg-name="Fox / CBC TV AZERBAYCAN" group-title="AZERBAYCAN",Fox / CBC TV AZERBAYCAN
-http://flussonic.izone.az:80/cbc/index.m3u8
 #EXTINF:-1 tvg-id="FTV.az@SD",FTV
 https://stream.ftv.az/live/ftv.m3u8
 #EXTINF:-1 tvg-id="GunAZTV.az@SD",GunAZ TV
