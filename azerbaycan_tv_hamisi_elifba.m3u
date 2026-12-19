@@ -128,5 +128,6 @@ https://xezer.tvstream.az/hls/stream/index.m3u8
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 #EXTINF:-1,KANAL D
 http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
-#EXTINF:-1,KANAL D HD
-https://demiroren-live.daioncdn.net/kanald/kanald.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="KanalD.tr" group-title="Türkiyə",Kanal D HD.G
+https://demiroren-live.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web&ce=3
