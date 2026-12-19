@@ -128,14 +128,8 @@ http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1,Cartoon Network Türkiye
 http://176.65.153.40:6002/play/a013/index.m3u8
-#EXTINF:-1,KANAL D HEVC G
-https://vavoo.to/vavoo-iptv/play/41138222975f1bf462585f
 #EXTINF:-1,Kanal D HD
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_720p.m3u8
-#EXTINF:-1,Xəzər TV
-https://www.xezerxeber.az/stream/index.m3u8
-#EXTINF:-1,Xəzər TV
-https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/xezer-tv.m3u8
 #EXTINF:-1 tvg-id="XezerTV.az" group-title="Azərbaycan",Xəzər TV
 #EXTVLCOPT:http-referrer=https://xezerxeber.az/
 https://xezer.tvstream.az/hls/stream/index.m3u8
