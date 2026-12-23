@@ -126,3 +126,5 @@ http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1,Kanal D HD
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_720p.m3u8
+#EXTINF:-1 tvg-id="ATV.tr" group-title="Türkiyə",ATV
+http://116.202.238.88/ATV_TR/tracks-v1a1/index.m3u8
