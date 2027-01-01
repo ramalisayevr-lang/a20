@@ -96,8 +96,6 @@ https://ncdn.telewebion.ir/sahand/live/playlist.m3u8
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 tvg-id="SonUmidTV.az@SD",Son Umid TV
 https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8
-#EXTINF:-1 tvg-name="Space TV" group-title="AZERBAYCAN",Space TV
-http://flussonic.izone.az:80/spacetv/index.m3u8
 #EXTINF:-1,Space TV
 https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-name="TMB TV" group-title="AZERBAYCAN",TMB TV
