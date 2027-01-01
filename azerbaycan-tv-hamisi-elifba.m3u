@@ -72,8 +72,6 @@ https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 http://flussonic.izone.az:80/muztvaz/index.m3u8
 #EXTINF:-1,Max TV
 https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,NTV
-https://str2.yodacdn.net/ntv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoibGl2ZW50diIsImlwIjoiMjEyLjQ3LjEyOC45NiIsInVhaCI6IjVjNTQ4NWIzMmY4MzY3MjgiLCJpYXQiOjE3OTg4MTA2NTcsImV4cCI6MTc5ODgzMjI1NywianRpIjoiZTBlNGViMTAyZDYzNWZlZSJ9.z8GXGQwqSYJiugIw3zQC_H8T0VO-wOonUwszRVPtewY
 #EXTINF:-1 tvg-id="NowMusicAZ.az@SD",Now Music AZ
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
 #EXTINF:-1 tvg-id="qerbiazerbaycan" tvg-name="Qərbi Azərbaycan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/2/21/Urmia_TV.svg/960px-Urmia_TV.svg.png" group-title="South Azerbaijan",Qərbi Azərbaycan TV
