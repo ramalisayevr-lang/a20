@@ -120,8 +120,6 @@ http://ctvbakuaz.xyz:8080/orxangence/eyvazusta/470849
 #EXTINF:-1 tvg-id="xezer" tvg-name="Xəzər TV" tvg-logo="https://yoda.az/logos/xazar.png" group-title="General",Xəzər TV
 #EXTVLCOPT:http-referrer=https://xezerxeber.az/
 https://xezer.tvstream.az/hls/stream/index.m3u8
-#EXTINF:-1 tvg-id="XezerTV" group-title="Azərbaycan",Xəzər TV
-https://str.yodacdn.net/xazartv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMjEyLjQ3LjEyOC45NiIsInVhaCI6IjVjNTQ4NWIzMmY4MzY3MjgiLCJpYXQiOjE3OTg3ODkxNTksImV4cCI6MTc5ODc5MDk1OSwianRpIjoiNDFlM2QzNGVkZjRmMzE0MSJ9.mJPZEckKDoc3JRGLiXwgowjzrZwXISCVcmp5umoDPYQ
 #EXTINF:-1 tvg-id="ZahraTV.az@SD",Zahra TV
 https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8
 #EXTINF:-1,KANAL D
@@ -134,3 +132,9 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_720p.m3u8
 #EXTINF:-1 tvg-id="Mult.ru@SD",Mult
 https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
+#EXTM3U
+#EXTINF:-1 tvg-id="XezerTV" group-title="Azərbaycan",Xəzər TV
+#EXTVLCOPT:http-referrer=https://yoda.az
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://YOUR_STREAM_LINK_HERE.m3u8
+
