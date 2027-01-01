@@ -132,9 +132,5 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_720p.m3u8
 #EXTINF:-1 tvg-id="Mult.ru@SD",Mult
 https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
-#EXTM3U
-#EXTINF:-1 tvg-id="XezerTV" group-title="Azərbaycan",Xəzər TV
-#EXTVLCOPT:http-referrer=https://yoda.az
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://YOUR_STREAM_LINK_HERE.m3u8
-
+#EXTINF:-1 tvg-id="KanalD.tr" tvg-name="Kanal D HD" group-title="Türkiyə",Kanal D HD
+https://yayin2.canlitv.fun/live/kanald.stream/playlist.m3u8?hash=24c026321133da644940840c3042043e
